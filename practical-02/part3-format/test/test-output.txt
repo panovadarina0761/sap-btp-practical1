@@ -1,0 +1,67 @@
+=== format = json -> application/json; charset=UTF-8 OK
+{
+    "Products": {
+        "Product": {
+            "ProductId": "HT-2000",
+            "Name": "Notebook Basic 15",
+            "Category": "Notebooks",
+            "Price": "956.00",
+            "CurrencyCode": "EUR",
+            "SupplierId": "100000004"
+        }
+    }
+}
+=== format = JSON -> application/json; charset=UTF-8 OK
+{
+    "Products": {
+        "Product": {
+            "ProductId": "HT-2000",
+            "Name": "Notebook Basic 15",
+            "Category": "Notebooks",
+            "Price": "956.00",
+            "CurrencyCode": "EUR",
+            "SupplierId": "100000004"
+        }
+    }
+}
+=== format = xml -> application/xml; charset=UTF-8 OK
+<?xml version="1.0" encoding="UTF-8"?>
+<Products>
+  <Product>
+    <ProductId>HT-2000</ProductId>
+    <Name>Notebook Basic 15</Name>
+    <Category>Notebooks</Category>
+    <Price>956.00</Price>
+    <CurrencyCode>EUR</CurrencyCode>
+    <SupplierId>100000004</SupplierId>
+  </Product>
+</Products>
+
+=== format = csv -> application/xml; charset=UTF-8 OK
+<?xml version="1.0" encoding="UTF-8"?>
+<Products>
+  <Product>
+    <ProductId>HT-2000</ProductId>
+    <Name>Notebook Basic 15</Name>
+    <Category>Notebooks</Category>
+    <Price>956.00</Price>
+    <CurrencyCode>EUR</CurrencyCode>
+    <SupplierId>100000004</SupplierId>
+  </Product>
+</Products>
+
+=== format missing -> application/xml; charset=UTF-8 OK
+<?xml version="1.0" encoding="UTF-8"?>
+<Products>
+  <Product>
+    <ProductId>HT-2000</ProductId>
+    <Name>Notebook Basic 15</Name>
+    <Category>Notebooks</Category>
+    <Price>956.00</Price>
+    <CurrencyCode>EUR</CurrencyCode>
+    <SupplierId>100000004</SupplierId>
+  </Product>
+</Products>
+
+
+5/5 tests passed
