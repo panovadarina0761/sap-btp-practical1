@@ -1,0 +1,19 @@
+<mvc:View
+    controllerName="ua.kpi.helloworld.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    displayBlock="true">
+    <App id="app">
+        <Page id="page" title="{i18n>appTitle}">
+            <content>
+                <VBox class="sapUiMediumMargin" alignItems="Center">
+                    <Title text="{i18n>greeting}" level="H1" titleStyle="H1" class="sapUiSmallMarginBottom"/>
+                    <Text text="{i18n>intro}" class="sapUiSmallMarginBottom"/>
+                    <Input id="nameInput" placeholder="{i18n>namePlaceholder}" width="20rem" submit=".onSayHello"/>
+                    <Button text="{i18n>sayHello}" type="Emphasized" icon="sap-icon://hello-world"
+                        press=".onSayHello" class="sapUiSmallMarginTop"/>
+                </VBox>
+            </content>
+        </Page>
+    </App>
+</mvc:View>

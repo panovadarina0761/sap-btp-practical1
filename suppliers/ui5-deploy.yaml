@@ -1,0 +1,15 @@
+specVersion: "4.0"
+metadata:
+  name: ua.kpi.suppliers
+type: application
+builder:
+  resources:
+    excludes:
+      - "/test/**"
+  customTasks:
+    - name: ui5-task-zipper
+      afterTask: generateVersionInfo
+      configuration:
+        archiveName: suppliers
+        additionalFiles:
+          - xs-app.json

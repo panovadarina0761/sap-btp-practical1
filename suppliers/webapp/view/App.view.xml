@@ -1,0 +1,59 @@
+<mvc:View
+    controllerName="ua.kpi.suppliers.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    displayBlock="true">
+    <App id="app">
+        <Page id="page" title="{i18n>appTitle}">
+            <content>
+                <Table
+                    id="suppliersTable"
+                    class="sapUiResponsiveContentPadding"
+                    items="{
+                        path: '/Suppliers',
+                        sorter: { path: 'CompanyName' }
+                    }"
+                    growing="true"
+                    growingThreshold="20"
+                    noDataText="{i18n>noData}"
+                    updateFinished=".onUpdateFinished">
+                    <headerToolbar>
+                        <OverflowToolbar>
+                            <Title id="tableTitle" text="{i18n>suppliersTitle}" level="H2"/>
+                            <ToolbarSpacer/>
+                            <SearchField width="16rem" placeholder="{i18n>searchPlaceholder}" search=".onSearch"/>
+                        </OverflowToolbar>
+                    </headerToolbar>
+                    <columns>
+                        <Column>
+                            <Text text="{i18n>colCompany}"/>
+                        </Column>
+                        <Column minScreenWidth="Tablet" demandPopin="true">
+                            <Text text="{i18n>colContact}"/>
+                        </Column>
+                        <Column minScreenWidth="Tablet" demandPopin="true">
+                            <Text text="{i18n>colCity}"/>
+                        </Column>
+                        <Column>
+                            <Text text="{i18n>colCountry}"/>
+                        </Column>
+                        <Column minScreenWidth="Desktop" demandPopin="true">
+                            <Text text="{i18n>colPhone}"/>
+                        </Column>
+                    </columns>
+                    <items>
+                        <ColumnListItem type="Navigation" press=".onPress">
+                            <cells>
+                                <ObjectIdentifier title="{CompanyName}" text="ID {SupplierID}"/>
+                                <Text text="{ContactName}"/>
+                                <Text text="{City}"/>
+                                <Text text="{Country}"/>
+                                <Text text="{Phone}"/>
+                            </cells>
+                        </ColumnListItem>
+                    </items>
+                </Table>
+            </content>
+        </Page>
+    </App>
+</mvc:View>
