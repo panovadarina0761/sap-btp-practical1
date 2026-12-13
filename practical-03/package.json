@@ -1,0 +1,18 @@
+{
+  "name": "helloworldsaas",
+  "version": "1.0.0",
+  "description": "Hello World SAPUI5 application as a multitenant SaaS on SAP BTP",
+  "private": true,
+  "scripts": {
+    "start": "ui5 serve --open index.html",
+    "build": "ui5 build --clean-dest",
+    "build:cf": "ui5 build preload --clean-dest --config ui5-deploy.yaml",
+    "build:mta": "mbt build",
+    "deploy": "cf deploy mta_archives/helloworldsaas_1.0.0.mtar",
+    "undeploy": "cf undeploy helloworldsaas --delete-services --delete-service-keys --delete-service-brokers"
+  },
+  "devDependencies": {
+    "@ui5/cli": "^4.0.0",
+    "ui5-task-zipper": "^3.0.0"
+  }
+}

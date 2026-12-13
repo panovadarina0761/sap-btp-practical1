@@ -1,0 +1,76 @@
+[
+  {
+    "_version": "3.0",
+    "identification": {
+      "id": "wz_helloworld_catalog",
+      "title": "Provider: Hello World",
+      "entityType": "catalog"
+    },
+    "payload": {
+      "viz": [
+        {
+          "appId": "ua.kpi.helloworld",
+          "vizId": "helloworld-display"
+        }
+      ]
+    },
+    "texts": [
+      {
+        "locale": "",
+        "textDictionary": {
+          "title": "Provider: Hello World"
+        }
+      }
+    ]
+  },
+  {
+    "_version": "3.0",
+    "identification": {
+      "id": "wz_helloworld_group",
+      "title": "Provider: Hello World",
+      "entityType": "group"
+    },
+    "payload": {
+      "viz": [
+        {
+          "appId": "ua.kpi.helloworld",
+          "vizId": "helloworld-display"
+        }
+      ]
+    },
+    "texts": [
+      {
+        "locale": "",
+        "textDictionary": {
+          "title": "Provider: Hello World"
+        }
+      }
+    ]
+  },
+  {
+    "_version": "3.0",
+    "identification": {
+      "id": "wz_helloworld_role",
+      "title": "Hello World user",
+      "description": "Hello World SaaS tiles",
+      "entityType": "role"
+    },
+    "payload": {
+      "apps": [
+        {
+          "id": "ua.kpi.helloworld"
+        }
+      ],
+      "catalogs": [
+        {
+          "id": "wz_helloworld_catalog"
+        }
+      ],
+      "groups": [
+        {
+          "id": "wz_helloworld_group"
+        }
+      ]
+    }
+  }
+]
